@@ -1,6 +1,8 @@
-<div>
-    Homepage
+@extends('app')
+
+@section('content')
+    <h1>Home page</h1>
     @foreach ($names as $name)
-        <h1>{{ $name }} - {!! $name !!}</h1>
+        {{ $name }} - {!! $name !!}<br>
     @endforeach
-</div>
+@endsection

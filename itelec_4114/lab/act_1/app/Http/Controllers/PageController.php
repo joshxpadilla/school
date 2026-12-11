@@ -8,7 +8,9 @@ class PageController extends Controller
 {
     public function home()
     {
-        $names = ['Joshua', 'Padilla', 'Mark', '<script>alert("Hello World")</script>'];
+        $names = ['Joshua', 'Padilla', 'Mark'];
+
+        //  $users = User::findAll();
         return view('page.home', compact('names'));
     }
 
